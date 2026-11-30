@@ -65,6 +65,10 @@
   align-items: start;
 }
 
+.career-hero-content {
+  min-width: 0;
+}
+
 .career-brand-pill {
   display: inline-flex;
   align-items: center;
@@ -212,8 +216,13 @@
 /* Hero Poster Slider (matching About Us) */
 .career-hero-slider-wrap {
   width: 100%;
+  min-width: 0;
   max-width: 520px;
   justify-self: center;
+}
+
+.career-hero-slider-wrap .swiper {
+  width: 100%;
 }
 
 .career-slider-intro {
@@ -844,12 +853,34 @@
     padding-top: 88px;
   }
 
+  .career-container {
+    padding: 0 16px;
+  }
+
+  .career-hero {
+    padding: 28px 0 36px;
+  }
+
+  .career-hero-grid {
+    gap: 28px;
+  }
+
+  .career-slider-eyebrow {
+    font-size: 12px;
+    letter-spacing: 4px;
+  }
+
   .career-slider-heading {
     white-space: normal;
   }
 
-  .career-hero {
-    padding: 36px 0;
+  .career-slide-image {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .quick-divider {
+    display: none;
   }
 
   .roles-grid,
