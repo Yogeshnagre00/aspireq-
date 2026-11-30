@@ -112,7 +112,11 @@ export const Footer = () => {
                 style={{ color: "#da1010" }}
               ></i>
             </a>
-            <a href="#" target="_blank" rel="noopener noreferrer">
+            <a
+              href="https://www.instagram.com/aspireqofficial/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <i className="fab fa-instagram"></i>
             </a>
           </div>

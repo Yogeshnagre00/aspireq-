@@ -1,5 +1,6 @@
 services:
   aspireq:
+    image: aspireq:latest
     build:
       context: .
       dockerfile: Dockerfile

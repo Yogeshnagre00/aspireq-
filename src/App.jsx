@@ -12,9 +12,9 @@ const BlogsCaseStudies = React.lazy(() =>
   import("./Pages/Blogs&CaseStudies/blogsCaseStudies")
 );
 const ProductsPage = React.lazy(() => import("./Pages/ProductsPage/products"));
-// const CareerPage = React.lazy(() =>
-//   import("./Pages/careerPage/CareerPage.jsx")
-// );
+const CareerPage = React.lazy(() =>
+  import("./Pages/careerPage/CareerPage.jsx")
+);
 const PrivacyPolicy = React.lazy(() =>
   import("./components/PrivacyPolicy/privacyPolicy")
 );
@@ -38,7 +38,7 @@ function App() {
           <Route path="/products" element={<ProductsPage />} />
           <Route path="/blogscasestudies" element={<BlogsCaseStudies />} />
           <Route path="/aboutus" element={<AboutUs />} />
-          {/* <Route path="/careers" element={<CareerPage />} /> */}
+          <Route path="/careers" element={<CareerPage />} />
           {/* <Route path="/apply" element={<ApplyForm />} /> */}
           <Route path="/contactus" element={<ContactForm />} />
           <Route path="/cookiespolicy" element={<CookiesPolicy />} />
