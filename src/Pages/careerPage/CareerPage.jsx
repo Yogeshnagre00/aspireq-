@@ -85,7 +85,7 @@ const PROGRAM_GALLERY = [
 
 const CONTACT_ENDPOINT =
   import.meta.env.VITE_CAREER_SCRIPT_URL ||
-  "https://script.google.com/macros/s/AKfycbwmakg-xSlMoRiW-n_10BChKkHvsWBVLDnfxaJjPVE5QPfuIEat2YsQxR5YZORYG2k-rw/exec?action=writecontactdetails";
+  "https://script.google.com/macros/s/AKfycbxsvomfFcKtJXIEoiaDpccWmE3z0N35uYmtq7UhSWYBJuBFJWWdGg_ORyL5FD3arUac/exec";
 
 const INITIAL_FORM = {
   firstName: "",

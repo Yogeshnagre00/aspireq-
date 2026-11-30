@@ -4,6 +4,8 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
+      args:
+        - VITE_CAREER_SCRIPT_URL
     container_name: aspireq-web
     ports:
       - "3000:80"

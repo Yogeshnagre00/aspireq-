@@ -7,6 +7,8 @@ COPY package.json package-lock.json ./
 RUN npm ci
 
 COPY . .
+ARG VITE_CAREER_SCRIPT_URL
+ENV VITE_CAREER_SCRIPT_URL=$VITE_CAREER_SCRIPT_URL
 RUN npm run build
 
 # Stage 2: Serve static files with Nginx
