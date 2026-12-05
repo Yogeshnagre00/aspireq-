@@ -16,7 +16,6 @@ import {
   FaLinkedin,
   FaShieldAlt,
   FaTimes,
-  FaWallet,
 } from "react-icons/fa";
 import { Footer } from "../../components/Footer/footer";
 import Navbar from "../../components/Header/header";
@@ -290,11 +289,20 @@ const CareerPage = () => {
                 into tech.
               </p>
 
-              <div className="career-deadline-pill">
-                <FaCalendarAlt aria-hidden="true" />
-                <span>
-                  Last Date to Apply: <strong>15 Dec</strong>
-                </span>
+              <div className="career-urgency-row">
+                <div className="career-deadline-pill">
+                  <FaCalendarAlt aria-hidden="true" />
+                  <span>
+                    Last Date to Apply: <strong>15 Dec</strong>
+                  </span>
+                </div>
+
+                <div className="career-seats-tag">
+                  <span className="seats-tag-dot" aria-hidden="true" />
+                  <span>
+                    Limited Batch: <strong>25 Seats Only</strong>
+                  </span>
+                </div>
               </div>
 
               <div className="career-hero-actions">
@@ -439,10 +447,7 @@ const CareerPage = () => {
               </div>
 
               <div className="highlight-box">
-                <div className="highlight-fee-row">
-                  <FaWallet className="fee-icon" aria-hidden="true" />
-                  <span className="highlight-value">₹20,000 Only</span>
-                </div>
+                <div className="highlight-value">₹20,000 Only</div>
                 <div className="highlight-label">
                   Training Fee (for 3 Months)
                 </div>
